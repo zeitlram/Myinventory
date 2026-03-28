@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&display=swap');
+
+:root {
+  font-family: 'Anuphan', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
