@@ -12,14 +12,20 @@ export default function Dashboard({ products }: { products: Product[] }) {
 
   return (
     <div className="animate-fade-in">
-      <h1 className="text-3xl font-bold mb-10 tracking-tight text-slate-800">แดชบอร์ด</h1>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    
+      <h1 className="text-5xl font-black mb-12 tracking-tighter text-black uppercase">
+        Dashboard
+      </h1>
+      
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {cards.map((card, i) => (
-          <div key={i} className="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm shadow-slate-200/50">
-            <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3">{card.label}</p>
+          <div key={i} className="bg-white p-8 rounded-[2rem] border border-slate-100 shadow-xl shadow-slate-200">
+            <p className="text-xs font-bold text-slate-900 uppercase tracking-widest mb-4">{card.label}</p>
             <div className="flex items-baseline gap-2">
-              <span className={`text-4xl font-semibold ${card.alert ? 'text-rose-500' : 'text-slate-800'}`}>{card.value}</span>
-              <span className="text-slate-400 text-sm">{card.unit}</span>
+              <span className={`text-4xl font-bold ${card.alert ? 'text-rose-500' : 'text-slate-900'}`}>
+                {card.value}
+              </span>
+              <span className="text-slate-500 text-sm font-medium">{card.unit}</span>
             </div>
           </div>
         ))}
